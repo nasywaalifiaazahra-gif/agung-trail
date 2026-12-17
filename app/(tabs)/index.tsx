@@ -1,31 +1,27 @@
-import { StyleSheet } from 'react-native';
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
-import EditScreenInfo from '@/components/EditScreenInfo';
-import { Text, View } from '@/components/Themed';
+const info = [
+  ['Gunung Agung', 'Gunung api aktif di Karangasem, Bali.'],
+  ['Sebelum mendaki', 'Cek status jalur dan jadwal upacara. Gunakan pemandu lokal.'],
+  ['Perhatian', 'Aplikasi ini bukan alat navigasi.'],
+];
 
-export default function TabOneScreen() {
+export default function Beranda() {
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>Tab One</Text>
-      <View style={styles.separator} lightColor="#eee" darkColor="rgba(255,255,255,0.1)" />
-      <EditScreenInfo path="app/(tabs)/index.tsx" />
-    </View>
+    <ScrollView style={styles.page} contentContainerStyle={{ padding: 16 }}>
+      {info.map(([judul, isi]) => (
+        <View key={judul} style={styles.card}>
+          <Text style={styles.title}>{judul}</Text>
+          <Text style={styles.text}>{isi}</Text>
+        </View>
+      ))}
+    </ScrollView>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  title: {
-    fontSize: 20,
-    fontWeight: 'bold',
-  },
-  separator: {
-    marginVertical: 30,
-    height: 1,
-    width: '80%',
-  },
+  page: { flex: 1, backgroundColor: '#f4f6f4' },
+  card: { backgroundColor: '#fff', padding: 16, borderRadius: 12, marginBottom: 12 },
+  title: { fontSize: 18, fontWeight: 'bold', color: '#1b5e20', marginBottom: 4 },
+  text: { color: '#333' },
 });
