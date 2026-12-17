@@ -1,4 +1,5 @@
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { router } from 'expo-router';
+import { Button, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 const info = [
   ['Gunung Agung', 'Gunung api aktif di Karangasem, Bali.'],
@@ -9,6 +10,8 @@ const info = [
 export default function Beranda() {
   return (
     <ScrollView style={styles.page} contentContainerStyle={{ padding: 16 }}>
+      <Button title="SOS & Evakuasi" color="#c62828" onPress={() => router.push('/sos' as any)} />
+      <View style={{ height: 12 }} />
       {info.map(([judul, isi]) => (
         <View key={judul} style={styles.card}>
           <Text style={styles.title}>{judul}</Text>
