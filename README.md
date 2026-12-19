@@ -44,11 +44,11 @@ Pendakian Gunung Agung sering ditutup saat ada upacara adat, dan kondisi jalur b
 
 | Beranda | Jalur | Peta |
 | --- | --- | --- |
-| ![Beranda](docs/beranda.png) | ![Jalur](docs/jalur.png) | ![Peta](docs/peta.png) |
+| ![Beranda](docs/beranda.jpg) | ![Jalur](docs/jalur.jpg) | ![Peta](docs/peta.jpg) |
 
 | Laporan | Form laporan | SOS |
 | --- | --- | --- |
-| ![Laporan](docs/laporan.png) | ![Form](docs/form.png) | ![SOS](docs/sos.png) |
+| ![Laporan](docs/laporan.jpg) | ![Form](docs/form.jpg) | ![SOS](docs/sos.jpg) |
 
 ## Cara menjalankan
 
